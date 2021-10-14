@@ -8,6 +8,7 @@ edition = "2018"
 [dependencies]
 blake3 = "0.3.7"
 bytelines = "2.2.2"
+file-lock = "1.1.20"
 itertools = "0.10.0"
 nix = "0.20.0"
 once_cell = "1.7.2"
