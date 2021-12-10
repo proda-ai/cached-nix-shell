@@ -9,7 +9,7 @@ edition = "2018"
 which = "4.1.0"
 
 [dependencies]
-blake3 = "0.3.7"
+blake3 = "1.2.0"
 bytelines = "2.2.2"
 itertools = "0.10.0"
 nix = "0.20.0"
