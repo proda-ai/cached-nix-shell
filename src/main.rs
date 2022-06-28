@@ -431,13 +431,14 @@ fn run_from_args(args: Vec<OsString>) {
 
     let (cmd, cmd_args) = match args.run {
         args::RunMode::InteractiveShell => (
-            "bash".into(),
+            "/usr/bin/bash".into(),
             vec!["--rcfile".into(), env!("CNS_RCFILE").into()],
         ),
         args::RunMode::Shell(cmd) => ("bash".into(), vec!["-c".into(), cmd]),
         args::RunMode::Exec(cmd, cmd_args) => (cmd, cmd_args),
     };
 
+    // eprintln!("cached-nix-shell: Running: {:?} {:?}", cmd, cmd_args);
     let exec = Command::new(cmd)
         .args(cmd_args)
         .env_clear()
